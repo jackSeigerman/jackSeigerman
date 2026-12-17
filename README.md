@@ -2,7 +2,7 @@ Hi, I'm Jack Seigerman, a software engineer based in Memphis, Tennessee. I work 
 
 I graduated from Rhodes College in 2026 with a B.S. in Computer Science.
 
-![Website](https://jackseigerman.com/) ![LinkedIn](https://www.linkedin.com/in/jackseigerman/)
+[Website](https://jackseigerman.com/) · [LinkedIn](https://www.linkedin.com/in/jackseigerman/)
 
 <p align="center">
   <a href="https://jackseigerman.com">
